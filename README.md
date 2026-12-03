@@ -1,5 +1,5 @@
 ## Notepad-Xplus
-
+- It is my first project of my life.
 - It is an online note-taking application that saves information into a Firebase database.
 - Utilized languages: JavaScript, React.js, CSS, and HTML.
 - Integrated with Firebase database.
